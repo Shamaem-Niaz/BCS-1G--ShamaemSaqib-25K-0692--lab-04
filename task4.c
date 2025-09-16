@@ -1,0 +1,51 @@
+#include <stdio.h>
+int main(){
+    int pizza_no;
+    int crust;
+    int crust_cost = 0;
+    int pizza_number;
+    float total_cost=0;
+    printf("each small pizza cost 8$\n");
+    printf("How many pizza do you want to order: ");
+    scanf("%d",&pizza_no);
+    getchar();
+    if (pizza_no <= 0){
+        printf("invalid number\n");
+    }else if (pizza_no > 1){
+        printf("check multi deal\n");
+        printf("1 pizzas cost 8$, 2 pizzas cost 15$ and 3 pizzas cost 21$\nenter your number of pizzas: ");
+        scanf("%d",&pizza_number);
+        getchar();
+        if (pizza_number == 1){
+            printf("you ordered 1 pizza\nCost = 8$\n");
+            total_cost = total_cost+8;
+        }else if(pizza_number == 2){
+            printf("you ordered 2 pizza's\nCost = 15$\n");
+            total_cost = total_cost+15;
+        }else if (pizza_number == 3){
+            printf("you ordered 3 pizza's\nCost = 21$\n");
+            total_cost = total_cost+21;
+        }else{
+            printf("enter in range 1-3\n");
+        }
+
+    }else{
+        printf("you ordered one pizza\nyour total = 8$\n");
+    }
+
+
+    printf("1.regular Crust = 0$\n2.thin crust = 1$\n3.stuffed crust = 2$\nenter your choice 1-3: ");
+    scanf("%d",&crust);
+    getchar();
+    if (crust == 1){
+        printf("regular crust added\n");
+    }else if (crust == 2){
+        crust_cost = crust_cost+1;
+        printf("thin crust added\n");
+    }else if (crust == 3){
+        crust_cost = crust_cost+2;
+        printf("stuffed crust added\n");
+    }else{
+        printf("enter choice 1-3\n");
+    }
+}
